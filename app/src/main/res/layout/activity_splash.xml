@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/bg_dark">
+
+    <TextView
+        android:id="@+id/tvSplashTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="EVADO"
+        android:textSize="64sp"
+        android:textStyle="bold"
+        android:textColor="@color/accent_light"
+        android:letterSpacing="0.3" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="BALL"
+        android:textSize="64sp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:letterSpacing="0.3"
+        android:layout_marginTop="-16dp" />
+
+    <View
+        android:layout_width="80dp"
+        android:layout_height="3dp"
+        android:background="@color/accent"
+        android:layout_marginTop="16dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="dodge. survive. dominate."
+        android:textSize="14sp"
+        android:textColor="@color/text_secondary"
+        android:layout_marginTop="16dp"
+        android:letterSpacing="0.1" />
+
+</LinearLayout>
